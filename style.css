@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #222;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+#themeBtn {
+  border: none;
+  cursor: pointer;
+  background-color: #22222200;
+  font-size: 2rem;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form select {
+  flex: 1;
+  padding: 12px;
+  border: 3px solid #ccc;
+  border-radius: 8px;
+
+  background-color: #cccccc00;
+}
+
+#addTask {
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 1.5rem;
+  background-color: white;
+  font-size: 21px;
+}
+
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  background-color: #12121200;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.card p {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category {
+  background: #7e7d7d;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.complete-btn {
+  background: green;
+  color: white;
+}
+
+.edit-btn {
+  background: orange;
+  color: white;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+}
+
+.completed h3 {
+  opacity: 0.6;
+}
+
+.event-demo,
+.pipeline {
+  margin-top: 40px;
+}
+
+.grandparent {
+  background-color: rgb(228, 228, 100);
+  padding: 100px;
+  border-radius: 1rem;
+  margin-top: 1rem;
+}
+
+.parent {
+  background-color: #ccc;
+  padding: 60px;
+  margin-top: 10px;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.child {
+  padding: 20px 30px;
+  margin-top: 10px;
+  background-color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 1rem;
+  margin-left: 1rem;
+}
+
+.flow {
+  margin-top: 20px;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.arrow {
+  text-align: center;
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .card,
+.dark .task-card,
+.dark .box {
+  background: #1f1f1f;
+}

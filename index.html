@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-theme="light">
+    <div class="container">
+      <header>
+        <h1>Task Manager</h1>
+        <button id="themeBtn"><small>Them</small><i class="fa-solid fa-lightbulb"></i></button>
+      </header>
+
+      <section class="task-form">
+        <input type="text" id="taskInput" placeholder="Enter Task Title..." />
+
+        <select id="category">
+          <option value="Work">Work</option>
+          <option value="Study">Study</option>
+          <option value="Personal">Personal</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <button id="addTask">Add Task</button>
+      </section>
+
+      <section class="search-box">
+        <input type="text" placeholder="Search Task..." id="searchInput"  />
+      </section>
+
+      <section class="stats">
+        <div class="card">
+          <h3>Total</h3>
+          <p id="totalTasks">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Completed</h3>
+          <p id="completedTasks">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Pending</h3>
+          <p id="pendingTasks">0</p>
+        </div>
+      </section>
+
+      <section id="taskContainer">
+      </section>
+
+      <section class="event-demo">
+        <h2>Event Propagation Demo</h2>
+
+        <div class="grandparent">
+          Grandparent
+
+          <div class="parent">
+            Parent
+
+            <button class="child">Child Button</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pipeline">
+        <h2>Browser Rendering Pipeline</h2>
+
+        <div class="flow">
+          <div class="box">HTML</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">Parsing</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">Tokenization</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">DOM Tree</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">CSS</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">CSSOM Tree</div>
+          <div class="arrow">↓</div>
+
+          <div class="box">DOM + CSSOM</div>
+
+          <div class="arrow">↓</div>
+
+          <div class="box">Render Tree</div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
